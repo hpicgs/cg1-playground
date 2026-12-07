@@ -92,9 +92,21 @@ Zu jeder Transformation gibt es eine, die sie rückgängig macht. Gib für eine 
 \end{task}
 
 \begin{task}[Herleitung der Rotationsmatrix (optional)]
-Ein Punkt $\vect{p} = (x, y)^\top$ hat den Abstand $r = \sqrt{x^2 + y^2}$ vom Ursprung und schließt mit der $x$-Achse den Winkel $\theta = \operatorname{atan2}(y, x)$ ein. Das Paar $(r, \theta)$ sind die Polarkoordinaten des Punktes.
+Gegeben ein Punkt $P = \begin{pmatrix} x \\ y \end{pmatrix}$. Beweist, dass
+$$
+P' =  
+\begin{pmatrix}
+\cos(\phi) & -\sin(\phi) \\
+\sin(\phi) & \cos(\phi) \\
+\end{pmatrix}
+\begin{pmatrix}
+x \\ y
+\end{pmatrix}
+$$
 
-Zeige damit, dass der um $\phi$ gedrehte Punkt $\vect{p}'$ gerade $R(\phi)\, \vect{p}$ ist. Die trigonometrischen Rechenregeln, etwa die Additionstheoreme, darfst du dabei als gegeben annehmen.
+wobei $P'$ dem um den Winkel $\phi$ rotierten Punkt $P$ entspricht.
+
+Hierbei ist es hilfreich, zunächst festzustellen, dass sich der Abstand zum Ursprung $r = \sqrt{x^2 + y^2}$ und der mit der x-Achse eingeschlossene Winkel $\theta = arctan2(y,x)$ direkt aus $P$ berechnen lassen. Man bezeichnet $(r, \theta)$ als die Polarkoordinaten des Punktes. Im Folgenden können die trigonometrischen Rechenregeln (z. B. Additionstheoreme) als gegeben angenommen werden.
 \end{task}
 
 ## Verkettung
